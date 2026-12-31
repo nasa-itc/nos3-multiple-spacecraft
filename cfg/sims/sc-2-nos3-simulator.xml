@@ -627,6 +627,10 @@
                     <downlink-close-criteria>none</downlink-close-criteria><!-- "none", "occulted" or "cnr" -->
                     <downlink-cnr-limit>15</downlink-cnr-limit>
                     <downlink-delay-on>false</downlink-delay-on>
+                    <comm-crosslink>6</comm-crosslink>
+                    <crosslink-close-criteria>none</crosslink-close-criteria>
+                    <crosslink-cnr-limit>15</crosslink-cnr-limit>
+                    <crosslink-delay-on>false</crosslink-delay-on>
                 </data-provider>               
             </hardware-model>
         </simulator>
